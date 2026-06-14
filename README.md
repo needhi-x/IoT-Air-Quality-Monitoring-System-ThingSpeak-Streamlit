@@ -82,10 +82,10 @@ IoT-Air-Quality/
 
 ## 📸 Screenshots Required
 ### Wokwi circuit setup  
-[setup]!(images/circuit_diag.png)
+![setup](images/circuit_diag.png)
 
 ### ThingSpeak dashboard 
-[dashboard]!(images/thingspeak_dashboard.png)
+![dashboard](images/thingspeak_dashboard.png)
 
 ---
 
